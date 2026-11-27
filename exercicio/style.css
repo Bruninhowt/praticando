@@ -1,0 +1,47 @@
+@charset "UTF-8";
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: darkgrey;
+}
+
+.container-father{
+    width: 100vw;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.container-children{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container-children img {
+    width: 150px;
+    opacity: 0;
+    transition: all 0.5s;
+}
+
+.container-children img:not(:first-child){
+    position: absolute;
+}
+
+.container-children img.ativo{
+    opacity: 1;
+}
+
+.nav button{
+    padding: 10px;
+    font-size: 1.2em;
+    border-radius: 8px;
+}
