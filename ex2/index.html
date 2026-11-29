@@ -4,73 +4,103 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Exercicio 2</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/77d21b60b0.js"></script>
 </head>
 <body>
     <header>
         <section class="cabecalho">
             <div id="nome">
-                <p>Bruno Freitas da Silveira</p>
+                <h1>Bruno Silveira</h1>
             </div>
-            <div id="menu-navegacao">
+            <nav id="menu-navegacao">
                 <ul>
-                    <li><a href="#">Inicio</a></li>
-                    <li><a href="#">Sobre</a></li>
-                    <li><a href="#">Projetos</a></li>
-                    <li><a href="#">Contato</a></li>
+                    <li><a href="#secao-inicio"><i class="fa-solid fa-house"></i></a></li>
+                    <li><a href="#secao-sobre"><i class="fa-solid fa-code-branch"></i></a></li>
+                    <li><a href="#secao-projeto"><i class="fa-solid fa-list-check"></i></a></li>
+                    <li><a href="#secao-contato"><i class="fa-solid fa-phone"></i></a></li>
                 </ul>
-            </div>
+
+            </nav>
         </section>
     </header>
 
     <main>
-        <section class="secaoInicio">
-            <h1>Secão Inicio</h1>
+        <section id="secao-inicio">
+            <h2>Inicio</h2>
             <p><span>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Modi, ipsam culpa. Omnis inventore maiores soluta magnam placeat distinctio doloribus. Laudantium natus quo eveniet, aperiam corporis harum corrupti adipisci minus? Porro.</span><span>Optio, veritatis fuga iusto laboriosam voluptatem ipsam repellendus, in ullam fugiat incidunt iste dignissimos id natus perferendis saepe fugit accusantium ad? Culpa harum atque nemo amet voluptatibus ut cupiditate repellat?</span></p>
             <div>
-                <button>Ver projetos</button>
+                <a href="#secao-projeto">Ver Projetos</a>
             </div>
         </section>
 
-        <section class="secaoSobre">
-            <img src="WhatsApp Image 2026-10-07 curriculo1.jpeg" alt="">
+        <section id="secao-sobre">
+            <h2>Sobre mim</h2>
+            <img src="img/WhatsApp Image 2026-10-07 curriculo1.jpeg" alt="foto-perfil">
             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid minima illum quo quod doloribus, nemo, quidem eius, temporibus corporis ipsa delectus est debitis! Cupiditate aliquid laudantium explicabo veniam saepe placeat?</p>
             <div id="habilidades">
-                <p>Minhas habilidades</p>
+                <h3>Minhas habilidades</h3>
                 <ul>
-                    <li><a href="#">CSS</a></li>
-                    <li><a href="#">HTML</a></li>
-                    <li><a href="#">JS</a></li>
+                    <li>CSS</li>
+                    <li>HTML</li>
+                    <li>JS</li>
                 </ul>
             </div>
         </section>
 
-        <section class="secaoProjeto">
-            <div class="cnoteiner-projeto">
-                <div class="projeto1">
-                    <p>projeto 1</p>
+        <section id="secao-projeto">
+            <h2>Meus projetos</h2>
+            <div class="conteiner-projeto">
+                <article class="card">
+                    <h3>projeto 1</h3>
                     <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolorem, recusandae. Veniam hic expedita ab dolores. Officia sunt cupiditate officiis porro nesciunt nobis itaque molestias. Voluptas eos possimus eius quidem iure!</p>
                     <a href="#">link do projeto</a>
-                </div>
-                <div class="projeto2">
-                    <p>projeto 2</p>
+                </article>
+                <article class="card">
+                    <h3>projeto 2</h3>
                     <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolorem, recusandae. Veniam hic expedita ab dolores. Officia sunt cupiditate officiis porro nesciunt nobis itaque molestias. Voluptas eos possimus eius quidem iure!</p>
                     <a href="#">link do projeto</a>
-                </div>
-                <div class="projeto3">
-                    <p>projeto 3</p>
+                </article>
+                <article class="card">
+                    <h3>projeto 3</h3>
                     <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolorem, recusandae. Veniam hic expedita ab dolores. Officia sunt cupiditate officiis porro nesciunt nobis itaque molestias. Voluptas eos possimus eius quidem iure!</p>
                     <a href="#">link do projeto</a>
-                </div>
+                </article>
             </div>
         </section>
 
-        <section class="secaoContato">
-            
+        <section id="secao-contato">
+            <h2>Contato</h2>
+            <form>
+                <div class="campo-nome">
+                    <label for="Inome">Nome: </label>
+                    <input type="text" name="Inome" id="Inome" required>
+                </div>
+                <div class="campo-email">
+                    <label for="Iemail">Email: </label>
+                    <input type="email" name="Iemail" id="Iemail" required>
+                </div>
+                <div class="campo-mensagem">
+                    <label for="mensagem">Mensagem: </label>
+                    <textarea
+                        id="mensagem"
+                        name="mensagem"
+                        rows="5"
+                        cols="40"
+                        placeholder="Digite aqui sua mensagem"  
+                        required                  
+                    ></textarea>
+                    <button type="submit">Enviar</button>
+                </div>
+            </form>
+
         </section>
     </main>
 
     <footer>
-        <p>Bruno Freitas da Silveira 2026</p>
+        <p>Bruno Freitas da Silveira <span id="ano">2026</span> </p>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
