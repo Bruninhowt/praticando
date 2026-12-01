@@ -6,6 +6,14 @@
     box-sizing: border-box;
 }
 
+*[id]{
+    scroll-margin-top: 60px;
+    margin: 10px;
+    border-radius: 10px;
+    padding: 10px;
+    color: var(--texto);
+}
+
 :root {
   --fundo-principal: #f5f4f8; 
   --texto: #201e26;           
@@ -15,14 +23,26 @@
   --fundo-card: #ffffff;      
 }
 
+html{
+    scroll-behavior: smooth;    
+    
+}
+
 body{
     background-color: var(--fundo-principal);
     padding: 10px;
     color: var(--texto);
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 h2, h3{
     color: var(--destaque-inverso);
+}
+
+header{
+    position: sticky;
+    top: 0px;
+    z-index: 1000;
 }
 
 /* CONFIGURANDO O MENU */
@@ -30,10 +50,11 @@ h2, h3{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    color: var(--cor-destaque);
+    color: var(--destaque);
     background-color: var(--fundo-card);
-    border-radius: 10px;
     padding: 10px;
+    border-radius: 10px;
+    margin: 10px;
 }
 
 .cabecalho ul{
@@ -44,58 +65,57 @@ h2, h3{
     font-size: 1.3em;
     text-decoration: none;
     padding: 5px;
-    padding: 10px;
     color: var(--texto);
 }
 
-#menu-navegacao li{
+.menu-navegacao li{
     list-style-type: none;
+}
+
+.cabecalho nav ul a{
+    transition: background-color 0.5s;
 }
 
 .cabecalho nav ul a:hover{
     background-color: var(--destaque-inverso);
     border-radius: 10px;
-    transition: background-color 0.5s;
+    
 }
 /* CONFIGURANDO A SEÇÃO INICIO */
-#secao-inicio{
+.secao-inicio{
     background-color: var(--fundo-card);
-    margin-top: 10px;
-    padding: 10px;
-    border-radius: 10px;
 }
 
-#secao-inicio  a{
+.secao-inicio  a{
+    display: inline-block;
     text-decoration: none;
     color: var(--texto);
     font-weight: bolder; 
+
+    transition: transform 0.5s;
 }
 
-#secao-inicio a:hover{
-    margin-left: 10px;
-    transition: margin-left 0.5s;
+.secao-inicio a:hover{
+    transform: translateX(10px);
 }
 /* CONFIGURANDO A SECAO SOBRE MIM */
-#secao-sobre{
+.secao-sobre{
     display: flex;
     flex-direction: column;
     background-color: var(--fundo-card);
     color: var(--texto);
-    padding: 10px;
-    margin-top: 10px;
-    border-radius: 10px;
 }
 
-#secao-sobre ul{
+.secao-sobre ul{
     list-style-type: none;
 }
 
-#foto{
+.foto{
     display: flex;
     margin: 10px 0px;
 }
 
-#foto img{
+.foto img{
     width: 200px;
     border-radius: 50%;
     height: 200px;
@@ -103,37 +123,39 @@ h2, h3{
     object-fit: cover;
 }
 
-#foto p{
+.foto p{
     margin: 10px;
 }
 
-#habilidades {
+.habilidades {
     font-weight: bolder;
     margin: 10px;
 }
 /* CONFIGURANDO SECAO PROJETOS */
-#secao-projeto{
+.secao-projeto{
     background-color: var(--fundo-card);
-    color: var(--texto);
-    padding: 0px;
-    margin-top: 10px;
-    border-radius: 10px;
+    margin: 10px;
 }
 
-#conteiner-projeto a{
+.conteiner-projeto a{
+    display: inline-block;
     text-decoration: none;
     color: var(--texto);
+    font-weight: bolder;
+
+
+    transition: transform 0.5s ease;
 }
 
-#conteiner-projeto a:hover{
-    margin-left: 8px;
-    transition: margin-left 0.5s;
+.conteiner-projeto a:hover{
+    transform: translateX(10px);
 }
 
 .card{
     background-color: var(--fundo-principal);
     color: var(--texto);
     margin-top: 10px;
+    padding: 10px;
     border-radius: 10px;
 }
 
@@ -143,22 +165,21 @@ h2, h3{
     padding: 10px;
     margin: 10px 0px;
     border-left: 5px solid var(--destaque-inverso);
+
+    transition: border-left 0.5s;
 }
 
 .card img:hover{
     border-left: 15px solid var(--destaque-inverso);
-    transition: border-left 0.5s;
+    
 }
-
-#secao-contato{
+/* CONFIGURANDO A SECAO CONTATO */
+.secao-contato{
     background-color: var(--fundo-card);
     color: var(--texto);
-    margin-top: 10px;
-    border-radius: 10px;
-    padding: 0px;
 }
 
-#secao-contato h2{
+.secao-contato h2{
     margin-bottom: 10px;
 }
 
@@ -168,11 +189,18 @@ form{
     border-radius: 10px;
 }
 
-#secao-contato input, textarea{
+.secao-contato input{
+    width: 100%;
+    max-width: 600px;
     margin-top: 5px;
     border-radius: 10px;
     padding: 5px;
     border: 1px solid var(--destaque);
+    cursor: text;
+}
+
+.secao-contato textarea{
+    width: 100%;
 }
 
 .campo-mensagem{
@@ -182,5 +210,17 @@ form{
 
 .campo-mensagem button{
     margin-top: 10px;
+    width: 20%;
+    padding: 3px;
 }
 
+footer{
+    color: var(--texto);
+    width: 95vw;
+    padding: 10px;
+    text-align: center;
+}
+
+.ano{
+    font-weight: bolder;
+}
