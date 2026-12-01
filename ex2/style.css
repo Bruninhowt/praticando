@@ -6,45 +6,181 @@
     box-sizing: border-box;
 }
 
-:root{
-    --fundo-principal: #ffffff;
-    --texto: #222222;
-    --texto-inverso:#ffffff;
-    --destaque-inverso: #2ffa06;
-    --cor-destaque: #1c6514;
-    --fundo-card: #ffffff;
+:root {
+  --fundo-principal: #f5f4f8; 
+  --texto: #201e26;           
+  --texto-inverso: #ffffff;  
+  --destaque: #6d28d9;        
+  --destaque-inverso: #a18eed;
+  --fundo-card: #ffffff;      
 }
 
 body{
-    min-height: 100%;
-    min-width: 100%;
     background-color: var(--fundo-principal);
     padding: 10px;
+    color: var(--texto);
 }
+
+h2, h3{
+    color: var(--destaque-inverso);
+}
+
 /* CONFIGURANDO O MENU */
 .cabecalho{
     display: flex;
     justify-content: space-between;
     align-items: center;
+    color: var(--cor-destaque);
+    background-color: var(--fundo-card);
+    border-radius: 10px;
+    padding: 10px;
 }
 
 .cabecalho ul{
     display: flex;
 }
 
-.cabecalho nav ul a{
+.cabecalho a{
     font-size: 1.3em;
     text-decoration: none;
     padding: 5px;
-    gap: 10px;
+    padding: 10px;
+    color: var(--texto);
 }
 
 #menu-navegacao li{
     list-style-type: none;
 }
 
-#secao-sobre img{
-    max-width: 50%;
+.cabecalho nav ul a:hover{
+    background-color: var(--destaque-inverso);
+    border-radius: 10px;
+    transition: background-color 0.5s;
+}
+/* CONFIGURANDO A SEÇÃO INICIO */
+#secao-inicio{
+    background-color: var(--fundo-card);
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+#secao-inicio  a{
+    text-decoration: none;
+    color: var(--texto);
+    font-weight: bolder; 
+}
+
+#secao-inicio a:hover{
+    margin-left: 10px;
+    transition: margin-left 0.5s;
+}
+/* CONFIGURANDO A SECAO SOBRE MIM */
+#secao-sobre{
+    display: flex;
+    flex-direction: column;
+    background-color: var(--fundo-card);
+    color: var(--texto);
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+#secao-sobre ul{
+    list-style-type: none;
+}
+
+#foto{
+    display: flex;
+    margin: 10px 0px;
+}
+
+#foto img{
+    width: 200px;
+    border-radius: 50%;
+    height: 200px;
     aspect-ratio: 1/1;
     object-fit: cover;
 }
+
+#foto p{
+    margin: 10px;
+}
+
+#habilidades {
+    font-weight: bolder;
+    margin: 10px;
+}
+/* CONFIGURANDO SECAO PROJETOS */
+#secao-projeto{
+    background-color: var(--fundo-card);
+    color: var(--texto);
+    padding: 0px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+#conteiner-projeto a{
+    text-decoration: none;
+    color: var(--texto);
+}
+
+#conteiner-projeto a:hover{
+    margin-left: 8px;
+    transition: margin-left 0.5s;
+}
+
+.card{
+    background-color: var(--fundo-principal);
+    color: var(--texto);
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+.card img{
+    width: 100%;
+    border-radius: 30px;
+    padding: 10px;
+    margin: 10px 0px;
+    border-left: 5px solid var(--destaque-inverso);
+}
+
+.card img:hover{
+    border-left: 15px solid var(--destaque-inverso);
+    transition: border-left 0.5s;
+}
+
+#secao-contato{
+    background-color: var(--fundo-card);
+    color: var(--texto);
+    margin-top: 10px;
+    border-radius: 10px;
+    padding: 0px;
+}
+
+#secao-contato h2{
+    margin-bottom: 10px;
+}
+
+form{
+    background-color: var(--fundo-principal);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+#secao-contato input, textarea{
+    margin-top: 5px;
+    border-radius: 10px;
+    padding: 5px;
+    border: 1px solid var(--destaque);
+}
+
+.campo-mensagem{
+    display: flex;
+    flex-direction: column;
+}
+
+.campo-mensagem button{
+    margin-top: 10px;
+}
+
