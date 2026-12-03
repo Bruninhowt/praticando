@@ -8,10 +8,13 @@
 
 *[id]{
     scroll-margin-top: 60px;
-    margin: 10px;
+}
+
+.botao{
+    background-color: var(--destaque-inverso);
+    padding: 5px;
     border-radius: 10px;
-    padding: 10px;
-    color: var(--texto);
+    margin-top: 5px;
 }
 
 :root {
@@ -43,6 +46,13 @@ header{
     position: sticky;
     top: 0px;
     z-index: 1000;
+}
+
+section{
+    margin: 10px;
+    border-radius: 10px;
+    padding: 10px;
+    color: var(--texto);
 }
 
 /* CONFIGURANDO O MENU */
@@ -90,6 +100,7 @@ header{
     display: inline-block;
     text-decoration: none;
     color: var(--texto);
+    background-color: var(--destaque-inverso);
     font-weight: bolder; 
 
     transition: transform 0.5s;
@@ -97,6 +108,7 @@ header{
 
 .secao-inicio a:hover{
     transform: translateX(10px);
+
 }
 /* CONFIGURANDO A SECAO SOBRE MIM */
 .secao-sobre{
@@ -137,12 +149,17 @@ header{
     margin: 10px;
 }
 
+.conteiner-projeto{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
 .conteiner-projeto a{
     display: inline-block;
     text-decoration: none;
     color: var(--texto);
     font-weight: bolder;
-
 
     transition: transform 0.5s ease;
 }
@@ -152,6 +169,7 @@ header{
 }
 
 .card{
+    width: 300px;
     background-color: var(--fundo-principal);
     color: var(--texto);
     margin-top: 10px;
