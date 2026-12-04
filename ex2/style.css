@@ -14,15 +14,15 @@
     background-color: var(--destaque-inverso);
     padding: 5px;
     border-radius: 10px;
-    margin-top: 5px;
+
 }
 
 :root {
-  --fundo-principal: #f5f4f8; 
-  --texto: #201e26;           
+  --fundo-principal: #F4F6F8; 
+  --texto: #000;           
   --texto-inverso: #ffffff;  
-  --destaque: #6d28d9;        
-  --destaque-inverso: #a18eed;
+  --destaque: #000;        
+  --destaque-inverso: rgba(91, 90, 90, 0.658);
   --fundo-card: #ffffff;      
 }
 
@@ -56,7 +56,7 @@ section{
 }
 
 /* CONFIGURANDO O MENU */
-.cabecalho{
+header{
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -67,11 +67,11 @@ section{
     margin: 10px;
 }
 
-.cabecalho ul{
+header ul{
     display: flex;
 }
 
-.cabecalho a{
+header a{
     font-size: 1.3em;
     text-decoration: none;
     padding: 5px;
@@ -82,11 +82,11 @@ section{
     list-style-type: none;
 }
 
-.cabecalho nav ul a{
+header nav ul a{
     transition: background-color 0.5s;
 }
 
-.cabecalho nav ul a:hover{
+header nav ul a:hover{
     background-color: var(--destaque-inverso);
     border-radius: 10px;
     
@@ -169,7 +169,7 @@ section{
 }
 
 .card{
-    width: 300px;
+    flex: 1 1 200px;
     background-color: var(--fundo-principal);
     color: var(--texto);
     margin-top: 10px;
