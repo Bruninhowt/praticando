@@ -7,7 +7,7 @@
 }
 
 *[id]{
-    scroll-margin-top: 60px;
+    scroll-margin-top: 5rem;
 }
 
 .botao{
@@ -210,11 +210,14 @@ form{
 .secao-contato input{
     width: 100%;
     max-width: 600px;
-    margin-top: 5px;
     border-radius: 10px;
     padding: 5px;
     border: 1px solid var(--destaque);
     cursor: text;
+}
+
+.campo-email{
+    margin-top: 10px;
 }
 
 .secao-contato textarea{
@@ -224,6 +227,7 @@ form{
 .campo-mensagem{
     display: flex;
     flex-direction: column;
+    margin-top: 10px;
 }
 
 .campo-mensagem button{
