@@ -1,5 +1,14 @@
 @charset "UTF-8";
 
+:root {
+  --fundo-principal: #F4F6F8; 
+  --texto: #000;           
+  --texto-inverso: #ffffff;  
+  --destaque: #000;        
+  --destaque-inverso: rgba(91, 90, 90, 0.658);
+  --fundo-card: #ffffff;      
+}
+
 *{
     margin: 0;
     padding: 0;
@@ -8,22 +17,6 @@
 
 *[id]{
     scroll-margin-top: 5rem;
-}
-
-.botao{
-    background-color: var(--destaque-inverso);
-    padding: 5px;
-    border-radius: 10px;
-
-}
-
-:root {
-  --fundo-principal: #F4F6F8; 
-  --texto: #000;           
-  --texto-inverso: #ffffff;  
-  --destaque: #000;        
-  --destaque-inverso: rgba(91, 90, 90, 0.658);
-  --fundo-card: #ffffff;      
 }
 
 html{
@@ -96,20 +89,26 @@ header nav ul a:hover{
     background-color: var(--fundo-card);
 }
 
-.secao-inicio  a{
+.botao{
     display: inline-block;
+    padding: 5px;
+    border-radius: 10px;
+    border: 1px solid var(--destaque);
     text-decoration: none;
+    margin-top: 5px;
     color: var(--texto);
-    background-color: var(--destaque-inverso);
-    font-weight: bolder; 
+    width: fit-content;
 
+    transition: background-color all 0.5s;
     transition: transform 0.5s;
 }
 
-.secao-inicio a:hover{
+.botao:hover{
+    color: var(--texto-inverso);
+    background-color: var(--destaque-inverso);
     transform: translateX(10px);
-
 }
+
 /* CONFIGURANDO A SECAO SOBRE MIM */
 .secao-sobre{
     display: flex;
@@ -230,15 +229,8 @@ form{
     margin-top: 10px;
 }
 
-.campo-mensagem button{
-    margin-top: 10px;
-    width: 20%;
-    padding: 3px;
-}
-
 footer{
     color: var(--texto);
-    width: 95vw;
     padding: 10px;
     text-align: center;
 }
