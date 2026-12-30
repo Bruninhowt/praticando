@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini projeto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Painel de tarefas</h1>
+        <div class="dado-contador">
+            <p>Tarfefas pendentes: </p>
+            <div class="contador">
+                0
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <form method="get">
+                <label for="tarefa">Tarefa: </label>
+                <input type="text" name="tarefa" id="tarefa">
+                <select name="opc" id="opc">
+                    <option value="" disabled selected>Escolha</option>
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="js">JS</option>
+                </select>
+                <button class="adicionar">Adicionar</button>
+            </form>
+
+            <button class="btn">Todas</button>
+            <button class="btn">Concluidos</button>
+            <button class="btn">Pendentes</button>
+        </section>
+
+        <section>
+            <p>Lista de tarefas</p>
+            <div class="lista-cartao">
+                <div class="cartao">
+                    <p>cartao de exemplo</p>
+                    <div>
+                        <button class="concluida">V</button>
+                        <button class="remover">X</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
